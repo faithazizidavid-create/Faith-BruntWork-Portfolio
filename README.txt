@@ -1,0 +1,1 @@
+BruntWork blind-review portfolio version. Personal email and LinkedIn profile/contact links have been removed. Portfolio name, work samples, case studies, and brand/project links are retained. This is a review copy; the original portfolio is unchanged.
